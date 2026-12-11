@@ -2,7 +2,7 @@
 // work in progress //
 ```
 
-These projects explore whether a specific interconnection between frontend/middleware/backend can be shown practical in writing full-stack software solutions. Each of the frontend/middleware/backend segments can be replaceable parts of the software committing to this pattern, rendering the whole system as a completely modular solution.
+These projects explore whether a specific interconnection between frontend/middleware/backend can be shown practical in writing full-stack software solutions. Each of the frontend/middleware/backend segments can be a replaceable part of the software committing to this pattern, rendering the whole system as a completely modular entirety.
 
 ```
 • • • • • • • • • • • • • • • • • • • • • • • •

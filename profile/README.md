@@ -56,5 +56,6 @@ These projects explore whether a specific interconnection between frontend/middl
 •                                                     •
 • • • • • • • • • • • • • • • • • • • • • • • • • • • •
 ```
+```
 // work in progress //
 ```

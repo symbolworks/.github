@@ -7,8 +7,10 @@ These projects explore whether a specific interconnection between frontend/middl
 ```
 • • • • • • • • • • • • • • • • • • • • • • • • • • • •
 •                                                     •
+•                    R E C U R S E                    •
+•                                                     •
 •   • • • • • • • • • • • • • • • • • • • • • • • •   •
-•   •         frontend / front middleware         •   •
+•   •    frontend / front middleware / recurse    •   •
 •   • • • • • • • • • • • • • • • • • • • • • • • •   •
 •             ▲                         •             •
 •             •                         •             •
@@ -21,7 +23,7 @@ These projects explore whether a specific interconnection between frontend/middl
 •             •                         •             •
 •             •                         ▼             •
 •   • • • • • • • • • • • • • • • • • • • • • • • •   •
-•   •          back middleware / backend          •   •
+•   •     recurse / back middleware / backend     •   •
 •   • • • • • • • • • • • • • • • • • • • • • • • •   •
 •                                                     •
 • • • • • • • • • • • • • • • • • • • • • • • • • • • •
